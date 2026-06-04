@@ -1,0 +1,65 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userprefs
+*.ncb
+*.aps
+*.pdb
+*.obj
+*.o
+*.ilk
+*.log
+*.bak
+*.cache
+*.sbr
+*.bsc
+*.lib
+*.ncb
+*.res
+*.tlb
+*.tlh
+*.tmp
+*.vspscc
+*.vssscc
+*.vsp
+*.vpw
+_ReSharper.*/
+[Tt]humbs.db
+[Dd]esktop.ini
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.exe
+*.dll
+*.com
+*.class
+*.jar
+*.exp
+*.lib
+
+# Packages
+packages/
+*.nupkg
+*.snk
+
+# Rider
+.idea/
+
+# DotNet Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Local settings
+*.local
+
+# ASP.NET Core configuration
+appsettings.json
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Staging.json
+appsettings.Local.json
